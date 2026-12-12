@@ -1,3 +1,29 @@
+# take imput element append into the list
+# seperate in +ve , -ve and zero numbers , print it
+# calculate the cube of +ve number and print it
+
+numbers = []
+for i in range(10):
+    n = int(input("enter numbers : "))
+    numbers.append(n)
+
+print("original list: ", numbers)
+
+select_positive = list(filter(lambda x: x > 0, numbers))
+cube_positive = list(map(lambda x: x *  x * x, select_positive))
+
+print("positive numbers: ", select_positive)
+print("cube of +ve numbers: ", cube_positive)
+
+select_negative = list(filter(lambda x: x < 0, numbers))
+print("-ve numbers: ", select_negative)
+
+select_zero = list(filter(lambda x: x == 0, numbers))
+print("zero numbers: ", select_zero)
+
+
+print("=====================================================================================")
+
 # take ten element input form user and append in the list
 # seperate it the even and odd element in different list
 # calculate the square the even and odd element in seperate list
