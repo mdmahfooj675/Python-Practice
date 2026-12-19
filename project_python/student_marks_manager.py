@@ -1,7 +1,3 @@
-# 1. Student Marks Manager
-# Students ka naam aur marks dictionary mein store karo. Add, view, average marks, aur sabse zyada marks wale student ko dhoondhna.
-# Naya concept: max() ke saath key argument, aur average ka calculation.
-
 def add_student(students: dict[str, float], name: str, marks: float) -> None:
     name = name.strip()
     if not name:
